@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Party He Wasn't Invited To: Why Kids With ADHD Keep Getting Left Out | Bloomwise</title>
+<meta name="description" content="What the research says about why kids with ADHD stop getting asked, and the placebo-controlled trial that moved the score researchers call peer problems.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#FFFDF8; --bloom-purple:#7B2D8E; --deep-purple:#5B2D84; --ink-plum:#3A2352;
+  --lavender-card:#F8F3FB; --blush-card:#FDF1F6; --lavender-pill:#F2E7F8; --magenta:#C9518F;
+  --leaf:#2F7721; --orange:#F77423; --gold:#FFD166; --heart-lilac:#9F59B8; --muted:#6C5C79;
+  --night:#2A1F4A; --paper:#FFF8EC;
+  --col:700px; --radius:20px; --shadow:0 4px 26px rgba(58,35,82,.11);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Nunito',sans-serif;font-size:17px;line-height:1.68;color:var(--ink-plum);background:var(--cream)}
+h1,h2,h3{font-family:'Baloo 2',cursive;line-height:1.15;color:var(--deep-purple)}
+h1{font-size:clamp(27px,3.6vw,38px);font-weight:800;text-wrap:balance}
+h1 .paren{display:block;color:var(--magenta);font-size:.72em;margin-top:8px;font-weight:700}
+h2{font-size:clamp(23px,2.7vw,29px);font-weight:800;margin:0 0 16px}
+h3{font-size:19px;font-weight:700}
+p{margin:0 0 1.05em}
+img,video{max-width:100%;display:block}
+.col{max-width:var(--col);margin:0 auto;padding:0 22px}
+.band{padding:48px 0}
+.band.lav{background:var(--lavender-card)}
+.band.blush{background:var(--blush-card)}
+.band.night{background:var(--night)}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
+.btn{display:inline-block;font-family:'Baloo 2',cursive;font-weight:700;font-size:18px;color:#fff;background:var(--bloom-purple);border:none;border-radius:999px;padding:14px 38px;text-decoration:none;box-shadow:var(--shadow);transition:transform .18s ease,background .18s ease;cursor:pointer}
+.btn:hover{background:var(--deep-purple);transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.subcta{display:block;margin-top:10px;font-size:14px;color:var(--muted);font-weight:700}
+.announce{background:var(--deep-purple);color:#fff;text-align:center;font-weight:700;font-size:13px;padding:7px 14px}
+.announce b{color:var(--gold)}
+.logobar{background:var(--deep-purple);padding:8px 0;text-align:center}
+.logobar img{display:inline-block;height:36px;width:auto}
+
+/* hero */
+.hero{background:linear-gradient(180deg,var(--lavender-card) 0%,var(--cream) 100%);padding:36px 0 20px;text-align:center}
+.stars{display:flex;justify-content:center;align-items:center;gap:8px;font-weight:800;font-size:14px;color:var(--deep-purple);margin:14px 0 6px}
+.stars .s{color:var(--gold);letter-spacing:2px;font-size:16px}
+
+/* phone chat mock */
+.phonewrap{display:flex;flex-direction:column;align-items:center;margin:22px 0 6px}
+.phone{width:min(370px,92vw);background:#fff;border-radius:34px;box-shadow:0 12px 40px rgba(58,35,82,.22);border:8px solid var(--night);overflow:hidden;text-align:left}
+.chat-hd{background:#F6F4F8;padding:13px 16px 9px;text-align:center;border-bottom:1px solid #E8E2EE}
+.chat-hd .avirow{display:flex;justify-content:center;margin-bottom:4px}
+.avi{width:28px;height:28px;border-radius:50%;font-size:12px;font-weight:800;color:#fff;display:flex;align-items:center;justify-content:center;margin:0 -4px;border:2px solid #F6F4F8}
+.chat-hd .nm{font-weight:800;font-size:14px;color:var(--ink-plum)}
+.chat-hd .sub{font-size:11px;color:#8B7F96;font-weight:700}
+.thread{padding:13px 12px 16px;background:#fff}
+.day{font-size:11px;color:#A79DB1;font-weight:800;text-align:center;margin:2px 0 11px}
+.msg{display:flex;gap:8px;margin-bottom:9px;align-items:flex-end}
+.msg .mavi{width:25px;height:25px;border-radius:50%;font-size:11px;font-weight:800;color:#fff;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.msg .stack{max-width:80%}
+.msg .who{font-size:10px;color:#A79DB1;font-weight:800;margin:0 0 2px 4px}
+.bub{background:#F1EDF5;border-radius:16px;border-bottom-left-radius:4px;padding:7px 12px;font-size:13px;color:var(--ink-plum);font-weight:600;line-height:1.4;width:fit-content}
+.photogrid{display:grid;grid-template-columns:1fr 1fr;gap:3px;border-radius:16px;border-bottom-left-radius:4px;overflow:hidden;width:226px}
+.photogrid img{width:100%;height:110px;object-fit:cover;display:block}
+.more{position:relative}
+.more img{filter:brightness(.45)}
+.more span{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:20px}
+.react{font-size:11px;background:#fff;border:1px solid #E8E2EE;border-radius:999px;padding:1px 7px;margin:3px 0 0 6px;width:fit-content;box-shadow:0 1px 3px rgba(0,0,0,.08);font-weight:700}
+.phonecap{font-size:14px;color:var(--muted);font-style:italic;margin-top:12px}
+.phonecap small{display:block;font-style:normal;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#B5AAC0;font-weight:800;margin-top:3px}
+
+figure{margin:24px 0}
+figure .frame{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);background:var(--lavender-pill)}
+figcaption{font-size:14px;color:var(--muted);font-style:italic;margin-top:10px}
+
+/* friendship bars */
+.frbars{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);padding:26px 24px;margin:26px 0}
+.frbars .cap{font-family:'Baloo 2',cursive;font-weight:800;font-size:17px;color:var(--deep-purple);margin-bottom:4px}
+.frbars .sub{font-size:13px;color:var(--muted);font-weight:700;margin-bottom:16px}
+.frow{margin-bottom:14px}
+.frow .lbl{display:flex;justify-content:space-between;font-size:14px;font-weight:800;margin-bottom:6px}
+.frow .lbl .v{color:var(--magenta)}
+.ftrack{height:20px;border-radius:999px;background:var(--lavender-pill);overflow:hidden}
+.ffill{height:100%;border-radius:999px;width:0;transition:width 1.6s ease}
+.ffill.a{background:var(--magenta)}
+.ffill.b{background:var(--heart-lilac);opacity:.55}
+.frbars .src{font-size:12px;color:var(--muted);margin-top:10px}
+
+/* beats */
+.beats{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);padding:26px 24px;margin:26px 0}
+.beats .cap{font-family:'Baloo 2',cursive;font-weight:800;font-size:17px;color:var(--deep-purple);margin-bottom:14px}
+.beatrow{display:flex;flex-wrap:wrap;gap:10px}
+.beat{background:var(--lavender-card);border:2px solid var(--lavender-pill);border-radius:999px;padding:8px 16px;font-size:14px;font-weight:800;color:var(--deep-purple)}
+.beats .under{margin-top:16px;font-family:'Caveat',cursive;font-size:22px;color:var(--heart-lilac);text-align:center}
+
+/* pull question */
+.pull{border-left:6px solid var(--magenta);background:#fff;border-radius:14px;box-shadow:var(--shadow);padding:18px 22px;margin:26px 0;font-family:'Baloo 2',cursive;font-size:clamp(20px,2.5vw,25px);font-weight:700;color:var(--deep-purple);line-height:1.3}
+
+/* trial card */
+.studytag{font-size:13px;font-weight:800;letter-spacing:.06em;color:var(--muted);text-transform:uppercase;text-align:center;margin:26px 0 12px}
+.trialcard{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);padding:26px 24px;margin:0 0 8px}
+.tc-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.tc{background:var(--lavender-card);border-radius:14px;padding:14px 16px;text-align:center}
+.tc .m{font-family:'Baloo 2',cursive;font-weight:800;font-size:17px;color:var(--deep-purple)}
+.tc .p{font-size:13px;font-weight:800;color:var(--magenta);margin-top:2px}
+.fineprint{font-size:13px;color:var(--muted);text-align:center;margin:12px 0 26px}
+
+/* honesty */
+.band.night h2{color:var(--paper)}
+.band.night p{color:#D9CFEA;font-size:16px}
+.night .cav{font-family:'Caveat',cursive;font-size:26px;color:var(--gold);display:block;margin-bottom:8px}
+
+/* product + offer */
+.prodwrap{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);padding:26px 24px;margin:24px 0}
+.offer{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);padding:28px 26px;margin:0;text-align:center}
+.offer .stars{margin:0 0 4px}
+.offer .pr{font-family:'Baloo 2',cursive;font-weight:800;font-size:42px;color:var(--bloom-purple);margin:6px 0 2px}
+.offer .was{font-size:17px;color:var(--muted);text-decoration:line-through}
+.offer .pill{display:inline-block;background:var(--magenta);color:#fff;font-weight:800;font-size:13px;border-radius:999px;padding:4px 12px;margin-left:8px}
+.buylist{list-style:none;margin:12px auto 18px;max-width:360px;text-align:left}
+.buylist li{display:flex;gap:9px;font-size:14px;margin-bottom:6px;font-weight:700}
+.buylist .tick{color:var(--leaf);font-weight:800}
+
+blockquote.rev{background:#fff;border-left:6px solid var(--heart-lilac);border-radius:14px;box-shadow:var(--shadow);padding:18px 20px;margin:0 0 14px;font-size:15px;font-style:italic}
+blockquote.rev .who{display:block;margin-top:8px;font-style:normal;font-weight:800;font-size:14px;color:var(--deep-purple)}
+
+.faq{margin:6px 0 0}
+.faq details{background:#fff;border-radius:16px;box-shadow:var(--shadow);margin-bottom:12px;overflow:hidden}
+.faq summary{cursor:pointer;list-style:none;padding:16px 20px;font-family:'Baloo 2',cursive;font-weight:700;font-size:17px;color:var(--deep-purple);display:flex;justify-content:space-between;align-items:center;gap:12px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";font-size:24px;color:var(--heart-lilac);transition:transform .2s}
+.faq details[open] summary:after{transform:rotate(45deg)}
+.faq .a{padding:0 20px 18px;font-size:15px;color:var(--muted)}
+
+footer{background:var(--night);color:#9C8CB8;font-size:12px;padding:38px 0 96px}
+footer p{margin-bottom:.8em}
+footer img{margin-bottom:16px}
+
+.sticky{position:fixed;left:0;right:0;bottom:0;background:#fff;box-shadow:0 -4px 26px rgba(58,35,82,.16);padding:10px 16px;display:flex;align-items:center;justify-content:center;gap:16px;z-index:60;transform:translateY(110%);transition:transform .35s ease}
+.sticky.show{transform:none}
+.sticky .t{font-weight:800;font-size:13px;color:var(--deep-purple)}
+.sticky .t b{color:var(--magenta)}
+.sticky .btn{font-size:15px;padding:9px 22px}
+
+@media (max-width:640px){
+  body{font-size:16px}
+  .tc-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<div class="logobar"><img src="assets/bts-logo.webp" alt="Bloomwise" width="154" height="57"></div>
+<div class="announce">First order <b>50% off</b> &nbsp;•&nbsp; 60 day money back guarantee &nbsp;•&nbsp; Free shipping over $50</div>
+
+<!-- ================= HERO ================= -->
+<header class="hero">
+  <div class="col">
+    <h1 class="rv">The Party He Wasn't Invited To: Why Kids With ADHD Keep Getting Left Out <span class="paren">(And What One Trial Found When Two Missing Nutrients Were Put Back)</span></h1>
+    <div class="stars rv"><span class="s">★★★★★</span> 4.9/5 from 10,000+ parents</div>
+
+    <div class="phonewrap rv">
+      <div class="phone">
+        <div class="chat-hd">
+          <div class="avirow"><span class="avi" style="background:#9F59B8">D</span><span class="avi" style="background:#C9518F">A</span><span class="avi" style="background:#5B8DB8">P</span><span class="avi" style="background:#C08A3E">J</span></div>
+          <div class="nm">Room 3B Parents 🎈</div>
+          <div class="sub">14 people</div>
+        </div>
+        <div class="thread">
+          <div class="day">Sunday 4:12 PM</div>
+          <div class="msg">
+            <span class="mavi" style="background:#9F59B8">D</span>
+            <div class="stack">
+              <div class="who">Dana</div>
+              <div class="photogrid">
+                <img src="assets/inv-party-castle.webp" alt="A bouncy castle at a backyard birthday party" width="113" height="110">
+                <img src="assets/inv-party-cake.webp" alt="A birthday cake shaped like a soccer ball" width="113" height="110">
+                <img src="assets/inv-party-shoes.webp" alt="A pile of kids shoes by the front door" width="113" height="110">
+                <div class="more"><img src="assets/inv-party-castle.webp" alt="" width="113" height="110"><span>+20</span></div>
+              </div>
+              <div class="react">❤️ 11</div>
+            </div>
+          </div>
+          <div class="msg">
+            <span class="mavi" style="background:#9F59B8">D</span>
+            <div class="stack"><div class="bub">THANK YOU everyone for coming!! Best day ever 🎉</div></div>
+          </div>
+          <div class="msg">
+            <span class="mavi" style="background:#C9518F">A</span>
+            <div class="stack"><div class="who">Amanda</div><div class="bub">He had the BEST time 🥹 thank you!!</div></div>
+          </div>
+          <div class="msg">
+            <span class="mavi" style="background:#5B8DB8">P</span>
+            <div class="stack"><div class="who">Priya</div><div class="bub">that cake!!! 😍⚽</div></div>
+          </div>
+          <div class="msg">
+            <span class="mavi" style="background:#C08A3E">J</span>
+            <div class="stack"><div class="who">Jess</div><div class="bub">Party of the year 🙌 the girls are still talking about it</div></div>
+          </div>
+        </div>
+      </div>
+      <p class="phonecap">Twenty-three photos. You scrolled through them twice.<small>Illustration</small></p>
+    </div>
+  </div>
+</header>
+
+<!-- ================= OPENING ================= -->
+<section class="band" style="padding-top:26px">
+  <div class="col">
+    <p>There are 23 photos in the class group chat. A bouncy castle. A cake shaped like a soccer ball. A pile of shoes by the front door, small and bright and happy.</p>
+    <p>You scroll through all 23 twice before you let yourself say the sentence out loud.</p>
+    <p>Every kid in the class is in at least one photo. Except yours.</p>
+    <p>You do the generous math first, because you are a good person. Maybe the parents could only invite ten. Maybe the invitation got lost in a backpack. Maybe.</p>
+    <p>But this is not the first party. And the playdates you set up never get returned. And at pickup, the other moms make plans in a little circle that never quite turns your way.</p>
+    <p>So let's not do the generous math today. Let's do the honest version instead.</p>
+  </div>
+</section>
+
+<!-- ================= NOT JUST YOUR KID ================= -->
+<section class="band lav">
+  <div class="col">
+    <h2 class="rv">It Is Not Just Your Kid. And It Is Not About How He Was Raised.</h2>
+    <p class="rv">Ask the researchers who study friendship in childhood and they will tell you something brutal and strangely comforting at the same time: kids with attention and self-regulation struggles get left out of things at far higher rates than other kids. It shows up in classroom studies over and over.</p>
+    <div class="frbars rv" id="frbars">
+      <div class="cap">Children with no reciprocated friendship</div>
+      <div class="sub">Researchers asked children to name their two best friends, then checked who named them back.</div>
+      <div class="frow">
+        <div class="lbl"><span>Children with ADHD</span><span class="v">56%</span></div>
+        <div class="ftrack"><div class="ffill a" data-w="56%"></div></div>
+      </div>
+      <div class="frow">
+        <div class="lbl"><span>Their classmates</span><span class="v">32%</span></div>
+        <div class="ftrack"><div class="ffill b" data-w="32%"></div></div>
+      </div>
+      <div class="src">Hoza, Mrug, et al., 2005. Sociometric data from the largest ADHD treatment study run in children.</div>
+    </div>
+    <p class="rv">More than half. Not because those kids are unkind. Because of something much smaller and much more fixable-sounding than "unlikeable."</p>
+    <p class="rv" style="font-weight:800;color:var(--deep-purple)">They miss beats.</p>
+  </div>
+</section>
+
+<!-- ================= THE BEATS ================= -->
+<section class="band">
+  <div class="col">
+    <h2 class="rv">The Beats</h2>
+    <p class="rv">Watch two eight-year-olds play and you are watching a sport with invisible rules.</p>
+    <div class="beats rv">
+      <div class="cap">The invisible rules of play</div>
+      <div class="beatrow">
+        <span class="beat">Wait your turn</span>
+        <span class="beat">Read the face</span>
+        <span class="beat">Lose without flipping the board</span>
+        <span class="beat">Let the other kid pick sometimes</span>
+        <span class="beat">Keep your voice at the size of the room</span>
+      </div>
+      <div class="under">every rule runs on a split second of self-control, hundreds of times an hour</div>
+    </div>
+    <p class="rv">A brain running low on its regulation supplies misses those beats. Not all of them. Just enough. He grabs the controller a moment too early. He melts down over the trade that wasn't fair. He talks over the punchline. The other kids do not have a word for any of this. They just drift. Quietly, politely, completely.</p>
+    <p class="rv">And then the invitations stop, and everyone is left holding a problem nobody caused on purpose. Him most of all.</p>
+    <figure class="rv">
+      <div class="frame"><img src="assets/inv-playground.webp" alt="A boy standing at the edge of a playground, watching a group of kids play in the distance" width="700" height="394" loading="lazy"></div>
+      <figcaption>Fifteen minutes, twice a day, at the edge of a game nobody asked him to join.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ================= THE QUESTION ================= -->
+<section class="band blush">
+  <div class="col">
+    <h2 class="rv">The Question</h2>
+    <p class="rv">It comes at bedtime, because the hard questions always do. Lights off, door half closed, his voice smaller than it was at dinner.</p>
+    <div class="pull rv">"Mom. Why doesn't anyone want to play with me?"</div>
+    <p class="rv">You had an answer ready for where babies come from. You had one ready for why the dog died. Nobody gave you one for this. So you say "I don't know, baby," and you sit in the hallway after, and you get out your phone, and you start searching.</p>
+    <figure class="rv">
+      <div class="frame"><img src="assets/inv-hero.webp" alt="A mother on the couch at night, her face lit by her phone" width="700" height="394" loading="lazy"></div>
+      <figcaption>Which is probably how you got here.</figcaption>
+    </figure>
+    <p class="rv">So here is the closest thing science has to an answer.</p>
+  </div>
+</section>
+
+<!-- ================= THE TRIAL ================= -->
+<section class="band">
+  <div class="col">
+    <h2 class="rv">The Trial</h2>
+    <p class="rv">In 2021, researchers ran a randomized, double-blind, placebo-controlled trial on 66 children with ADHD. For eight weeks, half the children received two nutrients that keep showing up low in kids who struggle with self-regulation: vitamin D and magnesium. The other half received a placebo. Nobody knew which was which.</p>
+    <p class="rv">Then they measured the children on a standard questionnaire that scores, among other things, exactly the territory you have been living in: emotional problems, conduct problems, and a category the researchers call peer problems. Trouble with other kids.</p>
+    <div class="studytag rv">Hemamy et al. · BMC Pediatrics · 2021 &nbsp;|&nbsp; 66 children with ADHD · 8 weeks · vs placebo</div>
+    <div class="trialcard rv">
+      <div class="tc-grid">
+        <div class="tc"><div class="m">Peer problems</div><div class="p">improved · p = 0.001</div></div>
+        <div class="tc"><div class="m">Emotional problems</div><div class="p">improved · p = 0.001</div></div>
+        <div class="tc"><div class="m">Conduct problems</div><div class="p">improved · p = 0.002</div></div>
+        <div class="tc"><div class="m">Total difficulties</div><div class="p">improved · p = 0.001</div></div>
+      </div>
+    </div>
+    <p class="fineprint rv">Fine print: hyperactivity scores did not significantly change. One trial, eight weeks, at doses the researchers set.</p>
+    <p class="rv">The children who got the two nutrients improved on every one of those measures compared to the children who got the placebo. Including the friendship one.</p>
+    <p class="rv">Read that fine print, though, because this page only works if you can trust it. The trial did not turn anyone into the most popular kid in class. It did not change hyperactivity scores at all. It is one study of 66 children. And the researchers used clinical doses that they chose for a study, under medical supervision.</p>
+    <p class="rv">What the trial shows is smaller and more important than a miracle: the systems behind the missed beats are not a personality. They run on supplies. And in at least one careful trial, restocking two of those supplies moved the exact scores that measure trouble with other kids.</p>
+  </div>
+</section>
+
+<!-- ================= RUNNING ON ================= -->
+<section class="band lav">
+  <div class="col">
+    <h2 class="rv">What Was He Running On?</h2>
+    <p class="rv">Here is the part that lands hardest for most parents: the two nutrients in that trial, vitamin D and magnesium, are two of the most common gaps in kids, period. Add zinc, which sits in the machinery the brain uses for its focus chemical, and the saffron extract that went head to head with a prescription in a separate six-week trial, and a pattern forms.</p>
+    <p class="rv" style="font-weight:800;color:var(--deep-purple)">Nobody looked at the pantry. Everybody looked at the kid.</p>
+    <p class="rv">You took him in for focus. You got behavior charts and seating changes and one very awkward conversation about screens. At no point did anyone ask what his regulation system was running on.</p>
+  </div>
+</section>
+
+<!-- ================= HONESTY ================= -->
+<section class="band night">
+  <div class="col rv">
+    <span class="cav">what we cannot promise</span>
+    <p>We are going to say this before we show you anything with a price on it.</p>
+    <p>No supplement can promise your son a birthday invitation. Friendship is not a dose. Other children make their own choices, slowly, for their own small reasons, and anyone who promises you otherwise is selling to the most tender part of you and should be ashamed.</p>
+    <p>Here is what can honestly be offered: the supplies his regulation system runs on, at kid-sized daily amounts, in a form he will actually take, every single day. And sixty days to watch what happens in your own house. The afternoons are where it shows first. The afternoons are where the beats live.</p>
+  </div>
+</section>
+
+<!-- ================= PRODUCT ================= -->
+<section class="band">
+  <div class="col">
+    <h2 class="rv">The Daily Melt</h2>
+    <figure class="rv">
+      <div class="frame"><img src="assets/bts-bottle.webp" alt="Bloomwise Kids Meltable jar with berries" width="700" height="525" loading="lazy" style="object-fit:contain;background:#EFE3F6"></div>
+    </figure>
+    <div class="prodwrap rv">
+      <p>Bloomwise is a daily meltable for kids ages 4 and up. Fourteen nutrients, including the vitamin D and magnesium from the trial above, plus zinc, L-theanine, and a studied dose of saffron extract. Berry flavored. Zero sugar. It dissolves on the tongue in about 12 seconds, or he can chew it.</p>
+      <p>Two meltables at breakfast. No water, no swallowing, no fight. For most families the fight ending is the first thing that changes.</p>
+      <p style="margin:0">And your pediatrician stays in charge. Bring the label to the next appointment. A supplement that is scared of your doctor is a supplement you should not buy.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= OFFER ================= -->
+<section class="band blush">
+  <div class="col">
+    <div class="offer rv">
+      <div class="stars"><span class="s">★★★★★</span> 4.9/5 from 10,000+ parents</div>
+      <h2 style="margin-bottom:4px">Bloomwise Kids Meltable</h2>
+      <div class="pr">$20.00 <span class="was">$39.99</span><span class="pill">50% off first order</span></div>
+      <ul class="buylist">
+        <li><span class="tick">✓</span> 60 day money back guarantee</li>
+        <li><span class="tick">✓</span> Free shipping on orders over $50</li>
+        <li><span class="tick">✓</span> Zero sugar, vegan, non-GMO, third-party tested</li>
+      </ul>
+      <a class="btn" href="https://hellobloomkids.com/products/bloomwise-kids-meltable">Get 50% Off Your First Order</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EXPECTATIONS ================= -->
+<section class="band">
+  <div class="col">
+    <h2 class="rv">What Parents Tend to Notice, and When</h2>
+    <p class="rv">Not invitations. Not week one. What parents describe, when it goes well, is quieter than that: the after-school hours get less sharp. The board game ends without an incident. A playdate goes fine, and then another one does. The invitations, if they come, come last, because other families move slowly. That is not the supplement's timeline. That is childhood's.</p>
+    <p class="rv">The saffron research measured at six weeks. The vitamin D and magnesium trial ran eight. That is why the guarantee runs sixty days: the full honest window, with room to spare.</p>
+  </div>
+</section>
+
+<!-- ================= REVIEWS ================= -->
+<section class="band lav">
+  <div class="col">
+    <h2 class="rv">Copied Word for Word From Our Store</h2>
+    <blockquote class="rev rv">"A month into BloomWise, the after-school explosions have gone from every single day to maybe twice a week. He's not a different kid — he's just more… himself. Calmer. Less frustrated. His little sister isn't scared of him anymore."<span class="who">Katie W. · Verified buyer</span></blockquote>
+    <blockquote class="rev rv">"I was the biggest skeptic. We've spent hundreds on supplements that collected dust. My son took the meltable day one without a single complaint. We're on month 3 and I just ordered our second round."<span class="who">Megan T. · Verified buyer</span></blockquote>
+    <blockquote class="rev rv">"the after-school meltdown used to be guaranteed. now maybe once a week. that's a completely different life for our family."<span class="who">Emily C. · Mom of two (ages 6 and 8)</span></blockquote>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="band">
+  <div class="col">
+    <h2 class="rv">Questions Parents Ask</h2>
+    <div class="faq rv">
+      <details><summary>Is this a friendship pill?</summary><div class="a">No, and please be suspicious of anyone selling one. Bloomwise feeds the self-regulation systems that social play runs on. What other children do with a calmer version of your son is up to them, and to time.</div></details>
+      <details><summary>He's on ADHD medication. Can we use this?</summary><div class="a">Doctor first, always. There are no stimulants and no sedatives in the formula, but the person who knows your child should make the call. Bring the label.</div></details>
+      <details><summary>How long until we see anything?</summary><div class="a">The honest answer: the trials above measured at six and eight weeks. Some families notice small things sooner, some later, some not at all, because every kid is different. That is why the guarantee runs 60 days.</div></details>
+      <details><summary>What ages is this for?</summary><div class="a">Ages 4 and up. One serving is two meltables with breakfast.</div></details>
+      <details><summary>What if he refuses it?</summary><div class="a">It is a berry melt, not a pill. Nothing to swallow, no water. If he refuses it anyway, the 60 days cover you, no jar return, no explaining.</div></details>
+      <details><summary>When should we see a doctor instead?</summary><div class="a">Some things are never a supplement conversation. Sudden changes in mood or behavior, a child who is being bullied or is hurting himself or others, school refusal, or sadness that will not lift. A doctor, and sometimes a counselor, always comes first.</div></details>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CLOSING ================= -->
+<section class="band blush">
+  <div class="col">
+    <figure class="rv" style="margin-top:0">
+      <div class="frame"><img src="assets/inv-bikes.webp" alt="Two boys riding bikes side by side at golden hour, laughing" width="700" height="394" loading="lazy"></div>
+    </figure>
+    <h2 class="rv">The Next Party</h2>
+    <p class="rv">Somewhere in next year there is a party that has not been planned yet. A backyard. A cake. A pile of small shoes by a front door.</p>
+    <p class="rv">Nobody can promise you he is in those photos. Here is what you can do: make sure that between now and then, his regulation system is not running on empty. Feed the beats. Give the sixty days. Keep the pediatrician. And let time do the slow, ordinary work that friendship is.</p>
+    <p class="rv">First jar $20. Sixty days to watch your own afternoons.</p>
+    <p class="rv" style="text-align:center;margin:26px 0 0" id="closing">
+      <a class="btn" href="https://hellobloomkids.com/products/bloomwise-kids-meltable">Get 50% Off Your First Order</a>
+      <span class="subcta">60 day money back guarantee · Free shipping over $50</span>
+    </p>
+  </div>
+</section>
+
+<footer>
+  <div class="col">
+    <img src="assets/bts-logo.webp" alt="Bloomwise" width="123" height="46">
+    <p>These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease. Use only as directed.</p>
+    <p>The studies described on this page are published research on nutrients and on children's peer relationships. They are not trials of Bloomwise. The group chat shown is an illustration.</p>
+    <p>The information on this page is for general education and is not a substitute for professional medical advice. If your child is being bullied, is hurting himself or others, or is showing sadness that will not lift, please speak with your pediatrician, and consider a counselor. Those needs come before any supplement.</p>
+    <p>© Hello Bloom Kids. All rights reserved.</p>
+  </div>
+</footer>
+
+<div class="sticky" id="sticky">
+  <span class="t">Bloomwise Kids Meltable • <b>$20.00</b> <s style="color:var(--muted)">$39.99</s></span>
+  <a class="btn" href="https://hellobloomkids.com/products/bloomwise-kids-meltable">Get 50% Off</a>
+</div>
+
+<script>
+const rv=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');rv.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.rv').forEach(el=>rv.observe(el));
+
+const fb=document.getElementById('frbars');
+if(fb){new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){fb.querySelectorAll('.ffill').forEach(f=>{f.style.width=f.dataset.w})}}),{threshold:.5}).observe(fb)}
+
+const sticky=document.getElementById('sticky');
+const hero=document.querySelector('.hero');
+const closing=document.getElementById('closing');
+function stickyCheck(){
+  const past=window.scrollY>(hero.offsetTop+hero.offsetHeight-100);
+  let over=false;
+  if(closing){const r=closing.getBoundingClientRect();if(r.top<window.innerHeight&&r.bottom>0)over=true}
+  const offer=document.querySelector('.offer');
+  if(offer){const r=offer.getBoundingClientRect();if(r.top<window.innerHeight&&r.bottom>0)over=true}
+  sticky.classList.toggle('show',past&&!over);
+}
+window.addEventListener('scroll',stickyCheck,{passive:true});stickyCheck();
+</script>
+</body>
+</html>
